@@ -33,7 +33,7 @@ jobs:
 
     - name: Build and push Docker image api
       run: |
-        docker build -t $IMAGE_NAME_API -f src/Dockerfile src
+        docker build -t $IMAGE_NAME_API:$GITHUB_SHA -f src/Dockerfile src
         docker build -t $IMAGE_NAME_API:latest -f src/Dockerfile src
         docker push $IMAGE_NAME_API:$GITHUB_SHA
         docker push $IMAGE_NAME_API:latest
