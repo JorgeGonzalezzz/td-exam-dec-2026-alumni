@@ -5,10 +5,11 @@ metadata:
   labels:
     app: api-gw
 spec:
-  type: [placeholder]
+  type: LoadBalancer #
   selector:
     app: api-gw
   ports:
     - name: http
-      port: [placeholder]
-      targetPort: [placeholder]
+      port: 80 #
+      targetPort: 6379 #
+
