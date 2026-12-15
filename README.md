@@ -59,3 +59,4 @@ de GCP y un fichero de credenciales de cuenta de servicio en la ruta indicada
 por `providers.tf`. El workflow de Actions, por separado, necesita las
 variables y el secreto de GitHub indicados arriba. No almacenes claves privadas
 ni contraseñas en el repositorio.
+
